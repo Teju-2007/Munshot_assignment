@@ -1,6 +1,8 @@
 # 🧳 Luggage Competitive Intelligence Dashboard
 ### Amazon India Market Analysis & Sentiment Synthesis
 
+* **Live Streamlit Web Application:** [Click Here to View Live Dashboard](https://munshotassignment-ehu5tmyuz2k6ua8fmfwtj2.streamlit.app/)
+
 ## 📌 Project Overview
 This project is a decision-ready competitive intelligence dashboard built to analyze the luggage market on Amazon India. It transforms raw marketplace data—product listings and customer reviews—into structured insights regarding pricing strategy, customer sentiment, and brand positioning.
 
